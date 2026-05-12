@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+dist/
+build/
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Java
+bin/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# OS
+.DS_Store
